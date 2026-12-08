@@ -7,7 +7,29 @@
 
     <title>Medusa Braids</title>
 
-    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link id="favicon" rel="icon" type="image/png" href="./medusa-preto.png">
+
+    <!-- Alternância automática de ícone -->
+    <script>
+        const favicon = document.getElementById("favicon");
+
+        const temaEscuro = window.matchMedia("(prefers-color-scheme: dark)");
+
+        function atualizarFavicon() {
+            if (temaEscuro.matches) {
+                favicon.href = "./medusa-branco.png";
+            } else {
+                favicon.href = "./medusa-preto.png";
+            }
+        }
+
+        atualizarFavicon();
+
+        temaEscuro.addEventListener("change", atualizarFavicon);
+    </script>
 
 </head>
 
