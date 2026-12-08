@@ -2,7 +2,6 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
@@ -29,7 +28,7 @@ header {
 }
 
 .main-nav a {
-    color: rgb(181, 11, 11);
+    color: #FFFFFF;
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
