@@ -13,12 +13,9 @@ body {
 
 /* CABEÇALHO */
 header {
-    width: calc(100% - 80px);
     max-width: 1200px;
     margin: 20px auto;
-
     background: rgba(20, 18, 21, 0.95);
-
     backdrop-filter: blur(12px);
 }
 
