@@ -13,7 +13,7 @@ body {
 
 /* CABEÇALHO */
 header {
-    max-width: 1200px;
+    padding: 20px;
     background: rgba(20, 18, 21, 0.95);
     backdrop-filter: blur(12px);
 }
