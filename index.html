@@ -1,42 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Ícone para modo claro -->
-    <link
-      rel="icon"
-      type="image/png"
-      href="medusa-preto.png"
-      media="(prefers-color-scheme: light)"
-    >
-    
-    <!-- Ícone para modo escuro -->
-    <link
-      rel="icon"
-      type="image/png"
-      href="medusa-branco.png"
-      media="(prefers-color-scheme: dark)"
-    >
 
     <title>Medusa Braids</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link id="favicon" rel="icon" type="image/png" href="./medusa-preto.png">
+
+    <!-- Alternância automática de ícone -->
+    <script>
+        const favicon = document.getElementById("favicon");
+
+        const temaEscuro = window.matchMedia("(prefers-color-scheme: dark)");
+
+        function atualizarFavicon() {
+            if (temaEscuro.matches) {
+                favicon.href = "./medusa-branco.png";
+            } else {
+                favicon.href = "./medusa-preto.png";
+            }
+        }
+
+        atualizarFavicon();
+
+        temaEscuro.addEventListener("change", atualizarFavicon);
+    </script>
+
 </head>
 
 <body>
-  <header>
-      
-    <!-- MENU -->
-    <nav class="main-nav">
-    <a href="#home">Home</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#services">Serviços</a>
-    <a href="#contact">Marcar horário⏰</a>
-    </nav>
-      
-  </header>
-</body>
 
+    <header>
+
+        <!-- MENU -->
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Serviços</a>
+            <a href="#contact">Marcar horário⏰</a>
+        </nav>
+
+    </header>
+
+</body>
 </html>
