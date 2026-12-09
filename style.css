@@ -41,6 +41,10 @@ header {
     object-fit: contain;
 }
 
+h1 {
+    color: #FFFFFF;
+}
+
 /* MENU */
 .main-nav {
     display: flex;
