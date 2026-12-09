@@ -19,16 +19,26 @@ body {
 header {
     width: 100%;
     min-height: 100px;
-    padding: 35px;
+    padding: 10px 30px;
     background: rgba(20, 18, 21, 0.95);
     backdrop-filter: blur(12px);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO E NOME */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
 .brand img {
-    width: 70px;
-    height: 70px;
+    width: 90px;
+    height: 90px;
     object-fit: contain;
-    justify-content: right;
 }
 
 /* MENU */
