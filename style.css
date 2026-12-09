@@ -67,6 +67,26 @@ h1 {
 
 /* CELULAR */
 @media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+        gap: 16px;
+        padding: 16px 20px;
+    }
+
+    .brand {
+        gap: 20px;
+    }
+
+    .brand img {
+        width: 70px;
+        height: 70px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
     .main-nav {
         justify-content: center;
         gap: 16px;
@@ -74,7 +94,7 @@ h1 {
     }
 
     .main-nav a {
-        font-size: 12px;
+        font-size: 14px;
     }
 }
 
