@@ -77,3 +77,159 @@ h1 {
         font-size: 12px;
     }
 }
+
+/* ============================================
+   NOVOS ESTILOS DA LANDING PAGE
+   ============================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+main section {
+    padding: 80px 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 36px;
+    margin-bottom: 16px;
+    color: #000000;
+}
+
+main p {
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 32px;
+    background-color: #000000;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #d6ad52;
+    color: #000000;
+}
+
+/* HOME / HERO */
+.hero {
+    padding: 120px 30px;
+}
+
+.hero h2 {
+    font-size: 48px;
+}
+
+/* PORTFOLIO */
+.gallery {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* SERVIÇOS */
+.cards {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    padding: 32px 24px;
+    background-color: #FFFFFF;
+    border-top: 4px solid #d6ad52;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.price {
+    display: block;
+    margin-top: 16px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #d6ad52;
+}
+
+/* MARCAR HORÁRIO / CONTATO */
+.contact {
+    background-color: #000000;
+    color: #FFFFFF;
+    max-width: none;
+}
+
+main section.contact h2,
+main section.contact p {
+    color: #FFFFFF;
+}
+
+.contact-info {
+    list-style: none;
+    margin-top: 24px;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.contact .btn {
+    background-color: #d6ad52;
+    color: #000000;
+}
+
+.contact .btn:hover {
+    background-color: #FFFFFF;
+}
+
+/* RODAPÉ */
+footer {
+    padding: 24px 30px;
+    background-color: #000000;
+    border-top: 1px solid #333333;
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+/* CELULAR (novas seções) */
+@media (max-width: 600px) {
+    main section {
+        padding: 56px 20px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    main h2 {
+        font-size: 28px;
+    }
+}
