@@ -416,8 +416,8 @@ h3 em {
 
 .gallery-item img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
     transition: transform .7s;
 }
 
