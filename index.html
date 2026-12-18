@@ -1,122 +1,328 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
-<head>    
-    <meta charset="utf-8">
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Medusa Braids</title>
+    <title>Medusa Braids | Tranças e Beleza</title>
+    <meta name="description" content="Realce sua beleza com tranças feitas com cuidado, estilo e personalidade. Conheça os modelos da Medusa Braids e agende seu horário.">
+    <meta name="theme-color" content="#171412">
 
-    <link rel="stylesheet" href="./style.css?v=2">
-
-    <!-- Favicon -->
+    <link rel="stylesheet" href="./style.css?v=3">
     <link id="favicon" rel="icon" type="image/png" href="./medusa-preto.png">
 
-    <!-- Alternância automática de ícone -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <script>
-        const favicon = document.getElementById("favicon");
-
         const temaEscuro = window.matchMedia("(prefers-color-scheme: dark)");
-
-        function atualizarFavicon() {
-            if (temaEscuro.matches) {
-                favicon.href = "./medusa-branco.png";
-            } else {
-                favicon.href = "./medusa-preto.png";
-            }
-        }
-
+        const atualizarFavicon = () => {
+            document.getElementById("favicon").href =
+                temaEscuro.matches ? "./medusa-branco.png" : "./medusa-preto.png";
+        };
         atualizarFavicon();
-
         temaEscuro.addEventListener("change", atualizarFavicon);
     </script>
-
 </head>
 
 <body>
 
-    <header>
-        <div class="brand">
-            <img src="./medusa-logo.png" alt="Logo Medusa Braids">
-            <h1>Medusa Braids</h1>
-        </div>
+    <div class="announcement">
+        <span>✦</span> SUA BELEZA, SUA IDENTIDADE, SEU ESTILO <span>✦</span>
+    </div>
 
-        <!-- MENU -->
+    <header class="header">
+        <a href="#home" class="brand">
+            <img src="./medusa-logo.png" alt="Medusa Braids">
+            <span>Medusa <strong>Braids</strong></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
         <nav class="main-nav">
-            <a href="#home">Home</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#services">Serviços</a>
-            <a href="#contact">Marcar horário⏰</a>
+            <a href="#home">Início</a>
+            <a href="#portfolio">Trabalhos</a>
+            <a href="#services">Modelos de tranças</a>
+            <a href="#about">Sobre</a>
+            <a href="#contact" class="nav-cta">Agendar horário ↗</a>
         </nav>
-
     </header>
 
     <main>
 
-        <!-- HOME / HERO -->
-        <section id="home" class="hero">
-            <h2>Título principal aqui</h2>
-            <p>Frase curta de apresentação aqui.</p>
-            <a href="#contact" class="btn">Texto do botão aqui</a>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content reveal">
+                <span class="eyebrow">MEDUSA BRAIDS · BELEZA E IDENTIDADE</span>
+
+                <h1>
+                    Sua beleza.<br>
+                    Suas raízes.<br>
+                    <em>Seu poder.</em>
+                </h1>
+
+                <p>
+                    Mais que tranças, uma expressão da sua personalidade.
+                    Encontre seu estilo e transforme seu visual com a Medusa Braids.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Descobrir estilos <span>↗</span></a>
+                    <a href="#portfolio" class="btn btn-outline">Ver trabalhos</a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="gold-star">✦</span>
+                    Beleza, cuidado e autenticidade em cada detalhe.
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="hero-image">
+                    <img src="./foto-1.jpg" alt="Trabalho de tranças Medusa Braids">
+                </div>
+                <div class="hero-decoration">BRAIDS<br>ARE ART.</div>
+                <div class="floating-tag">
+                    <span>✦</span>
+                    <div>
+                        <strong>Seu novo visual</strong>
+                        <small>Começa aqui</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bottom">MEDUSA BRAIDS — ESTILO QUE REPRESENTA</div>
         </section>
 
-        <!-- PORTFOLIO -->
-        <section id="portfolio" class="portfolio">
-            <h2>Portfolio</h2>
-            <p>Descrição do portfolio aqui.</p>
+        <!-- DIFERENCIAIS -->
+        <section class="features">
+            <div class="feature">
+                <span>✦</span>
+                <div><strong>Personalidade</strong><small>Seu estilo, suas escolhas</small></div>
+            </div>
+            <div class="feature">
+                <span>♡</span>
+                <div><strong>Cuidado</strong><small>Atenção em cada detalhe</small></div>
+            </div>
+            <div class="feature">
+                <span>♛</span>
+                <div><strong>Autenticidade</strong><small>Beleza que vem das raízes</small></div>
+            </div>
+        </section>
+
+        <!-- PORTFÓLIO -->
+        <section class="portfolio section" id="portfolio">
+            <div class="section-heading reveal">
+                <span class="eyebrow">NOSSO TRABALHO</span>
+                <h2>Arte em cada <em>trança.</em></h2>
+                <p>Inspirações e trabalhos feitos para valorizar sua beleza.</p>
+            </div>
 
             <div class="gallery">
-                <img src="./foto-1.jpg" alt="Descrição da foto 1">
-                <img src="./foto-2.jpg" alt="Descrição da foto 2">
-                <img src="./foto-3.jpg" alt="Descrição da foto 3">
-                <img src="./foto-4.jpg" alt="Descrição da foto 4">
+                <figure class="gallery-item reveal">
+                    <img src="./foto-1.jpg" alt="Tranças realizadas pela Medusa Braids">
+                    <figcaption>Beleza em cada detalhe</figcaption>
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="./foto-2.jpg" alt="Trabalho de tranças">
+                    <figcaption>Estilo e autenticidade</figcaption>
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="./foto-3.jpg" alt="Modelo de tranças">
+                    <figcaption>Uma expressão de identidade</figcaption>
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="./foto-4.jpg" alt="Tranças feitas à mão">
+                    <figcaption>Feito com cuidado</figcaption>
+                </figure>
+            </div>
+
+            <p class="gallery-note">As imagens são referências de trabalhos. Consulte os estilos disponíveis.</p>
+        </section>
+
+        <!-- MODELOS -->
+        <section class="services section" id="services">
+            <div class="section-heading reveal">
+                <span class="eyebrow">ENCONTRE SEU ESTILO</span>
+                <h2>Qual é a sua <em>vibe?</em></h2>
+                <p>Explore diferentes técnicas e modelos para encontrar a trança perfeita para você.</p>
+            </div>
+
+            <div class="category-title"><span>01</span> BOX BRAIDS & VARIAÇÕES</div>
+
+            <div class="braid-grid">
+                <article class="braid-card reveal">
+                    <img src="./fotos/box-braids.jpg" alt="Box Braids">
+                    <div class="braid-info"><span>CLÁSSICA</span><h3>Box Braids</h3><p>Tranças individuais divididas em quadrados, um clássico cheio de personalidade.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/knotless.jpg" alt="Knotless Braids">
+                    <div class="braid-info"><span>LEVEZA</span><h3>Knotless Braids</h3><p>Tranças sem nó na raiz, com acabamento mais natural e leve.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/goddess.jpg" alt="Goddess Braids">
+                    <div class="braid-info"><span>DELICADEZA</span><h3>Goddess Braids</h3><p>Tranças com fios soltos que criam um visual delicado e sofisticado.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/boho.jpg" alt="Boho Braids">
+                    <div class="braid-info"><span>ESTILO</span><h3>Boho Braids</h3><p>Uma combinação de tranças com mechas soltas para um visual despojado.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+            </div>
+
+            <div class="category-title"><span>02</span> TRANÇAS NAGÔ & RAIZ</div>
+
+            <div class="braid-grid">
+                <article class="braid-card reveal">
+                    <img src="./fotos/nago.jpg" alt="Tranças Nagô">
+                    <div class="braid-info"><span>TRADIÇÃO</span><h3>Tranças Nagô</h3><p>Tranças rente ao couro cabeludo, com desenhos e caminhos personalizados.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/cornrows.jpg" alt="Cornrows">
+                    <div class="braid-info"><span>VERSATILIDADE</span><h3>Cornrows</h3><p>Tranças embutidas com diferentes direções, divisões e desenhos.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/fulani.jpg" alt="Fulani Braids">
+                    <div class="braid-info"><span>IDENTIDADE</span><h3>Fulani Braids</h3><p>Combinação de tranças frontais e individuais, com visual marcante.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/lemonade.jpg" alt="Lemonade Braids">
+                    <div class="braid-info"><span>MODERNA</span><h3>Lemonade Braids</h3><p>Tranças laterais alinhadas, geralmente direcionadas para um dos lados.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+            </div>
+
+            <div class="category-title"><span>03</span> ESTILOS ESPECIAIS</div>
+
+            <div class="braid-grid">
+                <article class="braid-card reveal">
+                    <img src="./fotos/twist.jpg" alt="Senegalese Twists">
+                    <div class="braid-info"><span>TEXTURA</span><h3>Senegalese Twists</h3><p>Torções feitas com duas mechas, formando um visual elegante.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/passion-twist.jpg" alt="Passion Twists">
+                    <div class="braid-info"><span>VOLUME</span><h3>Passion Twists</h3><p>Torções com textura ondulada e acabamento descontraído.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/marley.jpg" alt="Marley Twists">
+                    <div class="braid-info"><span>NATURAL</span><h3>Marley Twists</h3><p>Torções com textura mais volumosa e aparência natural.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/goddess-locs.jpg" alt="Goddess Locs">
+                    <div class="braid-info"><span>SOFISTICAÇÃO</span><h3>Goddess Locs</h3><p>Estilo inspirado nos locs, com mechas soltas para um acabamento delicado.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/faux-locs.jpg" alt="Faux Locs">
+                    <div class="braid-info"><span>ATITUDE</span><h3>Faux Locs</h3><p>Locs artificiais que recriam o visual dos cabelos com dreadlocks.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/micro-braids.jpg" alt="Micro Braids">
+                    <div class="braid-info"><span>DETALHES</span><h3>Micro Braids</h3><p>Tranças bem fininhas, para um resultado delicado e cheio de movimento.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/jumbo.jpg" alt="Jumbo Braids">
+                    <div class="braid-info"><span>IMPACTO</span><h3>Jumbo Braids</h3><p>Tranças mais grossas e volumosas para um visual marcante.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+
+                <article class="braid-card reveal">
+                    <img src="./fotos/tribal.jpg" alt="Tribal Braids">
+                    <div class="braid-info"><span>EXPRESSÃO</span><h3>Tribal Braids</h3><p>Composições que misturam diferentes padrões e técnicas de tranças.</p><a href="#contact">Consultar disponibilidade ↗</a></div>
+                </article>
+            </div>
+
+            <div class="custom-banner reveal">
+                <div>
+                    <span class="eyebrow">NÃO ENCONTROU O SEU?</span>
+                    <h3>Seu estilo também pode ser <em>único.</em></h3>
+                    <p>Tem uma inspiração em mente? Envie sua referência e vamos conversar sobre as possibilidades.</p>
+                </div>
+                <a href="#contact" class="btn btn-primary">Conversar sobre meu estilo ↗</a>
             </div>
         </section>
 
-        <!-- SERVIÇOS -->
-        <section id="services" class="services">
-            <h2>Serviços</h2>
-
-            <div class="cards">
-                <article class="card">
-                    <h3>Nome do serviço</h3>
-                    <p>Descrição do serviço aqui.</p>
-                    <span class="price">R$ 00,00</span>
-                </article>
-
-                <article class="card">
-                    <h3>Nome do serviço</h3>
-                    <p>Descrição do serviço aqui.</p>
-                    <span class="price">R$ 00,00</span>
-                </article>
-
-                <article class="card">
-                    <h3>Nome do serviço</h3>
-                    <p>Descrição do serviço aqui.</p>
-                    <span class="price">R$ 00,00</span>
-                </article>
+        <!-- SOBRE -->
+        <section class="about section" id="about">
+            <div class="about-image reveal">
+                <img src="./foto-3.jpg" alt="Trabalho da Medusa Braids">
+                <span>MEDUSA BRAIDS</span>
+            </div>
+            <div class="about-content reveal">
+                <span class="eyebrow">UM POUCO SOBRE NÓS</span>
+                <h2>Beleza que começa nas <em>raízes.</em></h2>
+                <p>A Medusa Braids nasceu para celebrar a beleza, a identidade e a liberdade de expressão através das tranças.</p>
+                <p>Cada trabalho é uma oportunidade de criar algo especial, respeitando seu estilo e valorizando cada detalhe.</p>
+                <a href="#contact" class="text-link">Vamos criar seu próximo visual ↗</a>
             </div>
         </section>
 
-        <!-- MARCAR HORÁRIO / CONTATO -->
-        <section id="contact" class="contact">
-            <h2>Marcar horário⏰</h2>
-            <p>Texto de chamada para agendamento aqui.</p>
+        <!-- CONTATO -->
+        <section class="contact section" id="contact">
+            <div class="contact-content reveal">
+                <span class="eyebrow">SEU PRÓXIMO VISUAL COMEÇA AQUI</span>
+                <h2>Pronta para transformar seu <em>visual?</em></h2>
+                <p>Entre em contato, escolha seu estilo e consulte disponibilidade para agendar seu horário.</p>
+                <a href="https://wa.me/55XXXXXXXXXXX" target="_blank" rel="noopener" class="btn btn-primary">Agendar pelo WhatsApp ↗</a>
+            </div>
 
-            <ul class="contact-info">
-                <li>WhatsApp: (00) 00000-0000</li>
-                <li>Instagram: @seuperfil</li>
-                <li>Endereço / horário de atendimento aqui</li>
-            </ul>
-
-            <a href="https://wa.me/55XXXXXXXXXXX" class="btn">Chamar no WhatsApp</a>
+            <div class="contact-details reveal">
+                <div><span>WHATSAPP</span><strong>(00) 00000-0000</strong></div>
+                <div><span>INSTAGRAM</span><strong>@medusabraids</strong></div>
+                <div><span>ATENDIMENTO</span><strong>Com horário agendado</strong></div>
+            </div>
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 Medusa Braids. Todos os direitos reservados.</p>
+        <a href="#home" class="footer-brand">Medusa <strong>Braids.</strong></a>
+        <p>Beleza, identidade e estilo.</p>
+        <span>© 2026 Medusa Braids. Todos os direitos reservados.</span>
     </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/55XXXXXXXXXXX" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">☏</a>
+
+    <script>
+        // Menu mobile
+        const menuToggle = document.querySelector(".menu-toggle");
+        const nav = document.querySelector(".main-nav");
+
+        menuToggle.addEventListener("click", () => {
+            const aberto = nav.classList.toggle("active");
+            menuToggle.setAttribute("aria-expanded", aberto);
+        });
+
+        document.querySelectorAll(".main-nav a").forEach(link => {
+            link.addEventListener("click", () => {
+                nav.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        // Animações ao aparecer na tela
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach(item => observer.observe(item));
+    </script>
 
 </body>
 </html>
