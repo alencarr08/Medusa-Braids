@@ -37,6 +37,7 @@ a {
 img {
     display: block;
     max-width: 100%;
+    height: auto;
 }
 
 button {
@@ -46,7 +47,7 @@ button {
 /* ANÚNCIO SUPERIOR */
 
 .announcement {
-    height: 32px;
+    min-height: 32px;
     background: var(--gold);
     color: #211912;
     display: flex;
@@ -61,7 +62,7 @@ button {
 /* HEADER */
 
 .header {
-    height: 82px;
+    min-height: 82px;
     padding: 0 8%;
     display: flex;
     justify-content: space-between;
@@ -241,20 +242,22 @@ h3 em {
 }
 
 .hero-image {
-    height: 510px;
-    overflow: hidden;
-    border-radius: 220px 220px 8px 8px;
+    width: 100%;
+    height: auto;
+    overflow: visible;
     border: 1px solid rgba(201,166,107,.5);
+    border-radius: 220px 220px 8px 8px;
     padding: 9px;
     position: relative;
 }
 
 .hero-image img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 220px 220px 5px 5px;
-    animation: imageFloat 7s ease-in-out infinite;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 210px 210px 5px 5px;
+    animation: none;
 }
 
 @keyframes imageFloat {
@@ -411,7 +414,7 @@ h3 em {
 .gallery-item {
     height: auto;
     position: relative;
-    overflow: visible;
+    overflow: hidden;
     background: var(--card);
 }
 
@@ -419,8 +422,9 @@ h3 em {
     width: 100%;
     height: auto;
     object-fit: contain;
+    object-position: center;
     display: block;
-    transition: transform .7s;
+    transition: none;
 }
 
 .gallery-item:hover img {
@@ -428,10 +432,9 @@ h3 em {
 }
 
 .gallery-item figcaption {
-    position: absolute;
-    inset: auto 0 0;
-    padding: 40px 15px 17px;
-    background: linear-gradient(transparent, rgba(0,0,0,.8));
+    position: relative;
+    padding: 14px 15px 17px;
+    background: var(--card);
     font-size: 11px;
     letter-spacing: .5px;
 }
@@ -476,6 +479,7 @@ h3 em {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 19px;
+    align-items: start;
 }
 
 .braid-card {
@@ -493,13 +497,15 @@ h3 em {
 
 .braid-card > img {
     width: 100%;
-    height: 230px;
-    object-fit: cover;
-    transition: transform .6s;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    transition: none;
 }
 
 .braid-card:hover > img {
-    transform: scale(1.06);
+    transform: none;
 }
 
 .braid-info {
@@ -582,14 +588,16 @@ h3 em {
 }
 
 .about-image {
-    height: 490px;
+    width: 100%;
+    height: auto;
     position: relative;
 }
 
 .about-image img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
 }
 
 .about-image > span {
@@ -775,7 +783,7 @@ footer > span {
     }
 
     .header {
-        height: 70px;
+        min-height: 70px;
         padding: 0 6%;
     }
 
@@ -849,7 +857,7 @@ footer > span {
     }
 
     .hero-image {
-        height: 420px;
+        height: auto;
     }
 
     .hero-decoration {
@@ -917,7 +925,7 @@ footer > span {
     }
 
     .braid-card > img {
-        height: 175px;
+        height: auto;
     }
 
     .braid-info {
@@ -954,7 +962,7 @@ footer > span {
     }
 
     .about-image {
-        height: 380px;
+        height: auto;
     }
 
     .contact-details {
@@ -981,7 +989,7 @@ footer > span {
     }
 
     .braid-card > img {
-        height: 250px;
+        height: auto;
     }
 
     .braid-info p {
